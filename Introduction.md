@@ -1,5 +1,7 @@
 Welcome to the recsys wiki!
 
+Thanks [Eugene Yan](https://eugeneyan.com/writing/real-time-recommendations/)
+
 Most modern recommenders have two key components: candidate generation and ranking.
 
 Candidate generation is a fast—but coarse—approach to get (hundreds of) item candidates from millions of items. We trade off precision for efficiency to reduce the search space (e.g., from 100 million to 1,000 candidates, a 99.999% reduction). This is usually done via metadata-based filters (e.g., category, brand) or k-nearest neighbors.
