@@ -1,6 +1,6 @@
 Welcome to the recsys wiki!
 
-Thanks [Eugene Yan](https://eugeneyan.com/writing/real-time-recommendations/)
+Content from [Eugene Yan](https://eugeneyan.com/writing/real-time-recommendations/)
 
 Most modern recommenders have two key components: candidate generation and ranking.
 
